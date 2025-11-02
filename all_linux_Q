@@ -1,0 +1,26 @@
+    1  clear
+    2  mkdir test_dir
+    3  cd test_dir/
+    4  touch example.txt
+    5  mv example.txt renamed_example.txt
+    6  cat /etc/passwd
+    7  head -n 5/etc/passwd
+    8  head -n 5 /etc/passwd
+    9  tail -n 5 /etc/passwd
+   10  clear
+   11  grep "root /etc/passwd
+grep "root" /etc/passwd
+clear
+   12  grep "root" /etc/passwd
+   13  cd ..
+   14  zip -r test_dir.zip test_dir
+   15  unzip test_dir.zip -d unzipped_dir
+   16  wget https://example.com/sample.txt
+   17  clear
+   18  touch secure.txt
+   19  chmod 444 secure.txt
+   20  ls -l secure.txt 
+   21  export MY_VAR="hello Linux!"
+   22  echo $MY_VAR
+   23  history
+   24  history > all_linux_Q
